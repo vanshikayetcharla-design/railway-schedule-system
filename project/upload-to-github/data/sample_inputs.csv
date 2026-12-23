@@ -1,0 +1,27 @@
+case,train,train_name,train_is_at,late_now_min,weather,day,track_work,next_station,recorded_late_at_next_min,date
+1,SF101,Kalinga Superfast,Samalkot,6,Clear,Saturday,no,Rajahmundry,8,2025-01-04
+2,PS301,Morning Passenger,Tuni,31,Clear,Sunday,no,Annavaram,30,2025-08-24
+3,SF102,Krishna Superfast,Rajahmundry,0,Clear,Saturday,no,Tadepalligudem,1,2025-05-24
+4,EX205,Night Express,Tadepalligudem,0,Clear,Tuesday,no,Eluru,2,2025-01-28
+5,PS302,Coastal MEMU,Tuni,9,Rain,Saturday,no,Annavaram,1,2025-07-26
+6,SF104,Night Superfast,Anakapalle,11,Rain,Monday,no,Tuni,10,2025-09-22
+7,EX203,Simhachalam Express,Samalkot,2,Rain,Wednesday,no,Rajahmundry,1,2025-10-22
+8,EX204,Araku Link Express,Samalkot,31,Rain,Tuesday,no,Rajahmundry,28,2025-09-02
+9,EX201,Coastal Express,Visakhapatnam,2,Heavy Rain,Wednesday,no,Duvvada,4,2025-10-15
+10,SF101,Kalinga Superfast,Rajahmundry,26,Heavy Rain,Wednesday,no,Tadepalligudem,26,2025-10-15
+11,SF101,Kalinga Superfast,Anakapalle,28,Heavy Rain,Wednesday,no,Tuni,33,2025-10-15
+12,PS302,Coastal MEMU,Samalkot,12,Heavy Rain,Wednesday,no,Rajahmundry,14,2025-06-11
+13,SF104,Night Superfast,Rajahmundry,65,Fog,Tuesday,no,Tadepalligudem,66,2025-01-14
+14,SF104,Night Superfast,Eluru,12,Fog,Saturday,no,Vijayawada,18,2025-01-04
+15,EX202,Delta Express,Visakhapatnam,1,Fog,Friday,no,Duvvada,3,2025-12-19
+16,PS301,Morning Passenger,Anakapalle,10,Fog,Sunday,no,Tuni,13,2025-12-21
+17,EX201,Coastal Express,Tuni,60,Storm,Monday,no,Annavaram,61,2025-08-04
+18,SF104,Night Superfast,Annavaram,18,Storm,Monday,no,Samalkot,24,2025-08-04
+19,EX201,Coastal Express,Tadepalligudem,65,Storm,Thursday,no,Eluru,72,2025-12-18
+20,EX203,Simhachalam Express,Eluru,70,Storm,Thursday,no,Vijayawada,84,2025-12-18
+21,PS301,Morning Passenger,Eluru,6,Heat,Friday,no,Vijayawada,6,2025-05-09
+22,EX203,Simhachalam Express,Anakapalle,0,Heat,Friday,no,Tuni,4,2025-05-09
+23,SF102,Krishna Superfast,Rajahmundry,1,Heat,Thursday,no,Tadepalligudem,0,2025-06-12
+24,PS302,Coastal MEMU,Tuni,28,Heat,Friday,no,Annavaram,20,2025-05-09
+25,PS303,Evening Passenger,Tuni,0,Clear,Saturday,yes,Annavaram,8,2025-11-08
+26,EX205,Night Express,Eluru,0,Clear,Saturday,yes,Vijayawada,4,2025-10-18

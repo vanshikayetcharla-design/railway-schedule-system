@@ -1,0 +1,156 @@
+{
+  "best_model": "Gradient Boosting",
+  "results": [
+    {
+      "name": "No model (delay stays the same)",
+      "val": {
+        "mae": 2.44,
+        "rmse": 4.01,
+        "r2": 0.971,
+        "within_5_min_pct": 89.4
+      },
+      "test": {
+        "mae": 2.65,
+        "rmse": 4.5,
+        "r2": 0.946,
+        "within_5_min_pct": 87.9
+      }
+    },
+    {
+      "name": "Linear Regression",
+      "val": {
+        "mae": 2.12,
+        "rmse": 3.44,
+        "r2": 0.978,
+        "within_5_min_pct": 92.3
+      },
+      "test": {
+        "mae": 2.24,
+        "rmse": 3.62,
+        "r2": 0.965,
+        "within_5_min_pct": 91.0
+      }
+    },
+    {
+      "name": "Random Forest",
+      "val": {
+        "mae": 1.74,
+        "rmse": 3.16,
+        "r2": 0.982,
+        "within_5_min_pct": 94.5
+      },
+      "test": {
+        "mae": 1.86,
+        "rmse": 3.22,
+        "r2": 0.972,
+        "within_5_min_pct": 93.3
+      }
+    },
+    {
+      "name": "Gradient Boosting",
+      "val": {
+        "mae": 1.62,
+        "rmse": 3.03,
+        "r2": 0.983,
+        "within_5_min_pct": 95.2
+      },
+      "test": {
+        "mae": 1.71,
+        "rmse": 3.03,
+        "r2": 0.976,
+        "within_5_min_pct": 94.3
+      }
+    }
+  ],
+  "range_coverage_pct": 89.6,
+  "importance": [
+    {
+      "feature": "delay_prev_min",
+      "label": "Delay at previous station",
+      "mae_increase": 10.05
+    },
+    {
+      "feature": "track_work",
+      "label": "Track work",
+      "mae_increase": 0.5
+    },
+    {
+      "feature": "weather",
+      "label": "Weather",
+      "mae_increase": 0.48
+    },
+    {
+      "feature": "slack_min",
+      "label": "Timetable buffer",
+      "mae_increase": 0.42
+    },
+    {
+      "feature": "hour",
+      "label": "Time of day",
+      "mae_increase": 0.11
+    },
+    {
+      "feature": "day_of_week",
+      "label": "Day of week",
+      "mae_increase": 0.05
+    },
+    {
+      "feature": "segment_km",
+      "label": "Section length",
+      "mae_increase": 0.04
+    },
+    {
+      "feature": "train_type",
+      "label": "Train type",
+      "mae_increase": 0.01
+    }
+  ],
+  "rows_total": 39420,
+  "rows_used": 39261,
+  "rows_special": 159,
+  "special_reasons": {
+    "Signal failure": 44,
+    "Cattle run-over": 41,
+    "Accident or track obstruction": 40,
+    "Engine failure": 34
+  },
+  "special_avg_extra_min": 102.0,
+  "split_rows": {
+    "train": 27432,
+    "val": 5808,
+    "test": 6021
+  },
+  "days": 365,
+  "added_by_weather": [
+    {
+      "weather": "Storm",
+      "avg_added_min": 10.35,
+      "rows": 752
+    },
+    {
+      "weather": "Fog",
+      "avg_added_min": 5.17,
+      "rows": 704
+    },
+    {
+      "weather": "Heavy Rain",
+      "avg_added_min": 2.63,
+      "rows": 2584
+    },
+    {
+      "weather": "Heat",
+      "avg_added_min": 0.91,
+      "rows": 1272
+    },
+    {
+      "weather": "Rain",
+      "avg_added_min": 0.46,
+      "rows": 6572
+    },
+    {
+      "weather": "Clear",
+      "avg_added_min": -0.11,
+      "rows": 27377
+    }
+  ]
+}
